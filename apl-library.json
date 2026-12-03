@@ -1,0 +1,20 @@
+{
+  "name": "deltalake",
+  "package": "deltalake",
+  "version": "1.0.0",
+  "title": "مكتبة deltalake — جداول دلتا ليك للبيانات للغة APL",
+  "description": "جداول دلتا ليك للبيانات. كلمات عربية للغة APL تلف حزمة deltalake.",
+  "entry": "deltalake_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "deltalake"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "deltalake"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-deltalake"
+}
